@@ -1,16 +1,16 @@
-<!-- ═══════════════════════════════════════════════════════════
-     PASAN HANSAKA — GITHUB PROFILE README — v2026 (DARK + LIGHT)
-     ═══════════════════════════════════════════════════════════ -->
+﻿<!-- â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•
+     PASAN HANSAKA â€” GITHUB PROFILE README â€” v2026 (DARK + LIGHT)
+     â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â•â• -->
 
 <div align="center">
 
-<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  HERO BANNER  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<!-- â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“  HERO BANNER  â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“ -->
 
-<img src="https://raw.githubusercontent.com/pasanhansaka/pasanhansaka/main/header.svg" width="100%" alt="Pasan Hansaka — Full-Stack Engineer"/>
+<img src="https://raw.githubusercontent.com/pasanhansaka/pasanhansaka/main/header.svg" width="100%" alt="Pasan Hansaka â€” Full-Stack Engineer"/>
 
 <br/>
 
-<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  TYPING  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<!-- â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“  TYPING  â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“ -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2200&pause=700&color=C084FC&background=00000000&center=true&vCenter=true&width=780&lines=%E2%9A%A1+SE+Intern+%40+Synapse+Solutions;%F0%9F%94%A5+Meta+Marketing+API+%7C+Spring+MVC+%7C+AngularJS+%7C+MySQL;%F0%9F%8E%93+BSc+(Hons)+Software+Engineering+%E2%80%94+Birmingham+City+University;%F0%9F%9A%80+Open+to%3A+Freelance+%E2%80%A2+Collabs+%E2%80%A2+Open-Source"/>
@@ -20,7 +20,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:transparent,30:9333ea,50:c084fc,70:9333ea,100:transparent" width="100%"/>
 
-<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  SOCIALS  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<!-- â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“  SOCIALS  â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“ -->
 
 <a href="https://pasanhansaka.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0d0020?style=for-the-badge&logo=googlechrome&logoColor=e879f9&labelColor=1a0040"/></a>&nbsp;
 <a href="mailto:pasanhansaka31@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d0020?style=for-the-badge&logo=gmail&logoColor=e879f9&labelColor=1a0040"/></a>&nbsp;
@@ -33,7 +33,7 @@
 
 <br/><br/>
 
-*💼 Open to Freelance &nbsp;·&nbsp; 🤝 Collaborations &nbsp;·&nbsp; 🌐 Open-Source*
+*ðŸ’¼ Open to Freelance &nbsp;Â·&nbsp; ðŸ¤ Collaborations &nbsp;Â·&nbsp; ðŸŒ Open-Source*
 
 <br/>
 
@@ -49,13 +49,13 @@
 
 ---
 
-<!-- ████  WHO AM I  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  WHO AM I  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20%20Who%20Am%20I&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20%20Who%20Am%20I&fontSize=20&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20%20Who%20Am%20I&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="Who Am I"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20%20Who%20Am%20I&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20%20Who%20Am%20I&fontSize=20&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB%20%20Who%20Am%20I&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="Who Am I"/>
 </picture>
 </div>
 
@@ -70,27 +70,27 @@
     <img src="https://raw.githubusercontent.com/pasanhansaka/pasanhansaka/main/pasan_ascii_dark.svg" width="250" alt="Pasan Hansaka"/>
   </picture>
   <br/>
-  <sub><b>Pasan Hansaka</b> · Kalutara, Sri Lanka 🇱🇰</sub>
+  <sub><b>Pasan Hansaka</b> Â· Kalutara, Sri Lanka ðŸ‡±ðŸ‡°</sub>
 </td>
 <td valign="middle" width="68%">
 
 ```typescript
 const pasan: FullStackEngineer = {
   name:     "Pasan Hansaka",
-  from:     "Kalutara, Sri Lanka 🇱🇰",
-  degree:   "BSc (Hons) Software Engineering — BCU, UK",
+  from:     "Kalutara, Sri Lanka ðŸ‡±ðŸ‡°",
+  degree:   "BSc (Hons) Software Engineering â€” BCU, UK",
   current:  "SE Intern @ Synapse Solutions",
   roles:    ["Backend Architect", "Full-Stack Dev", "UI/UX"],
   motto:    "Ship fast. Design beautifully. Scale infinitely.",
 
   building: [
-    "Enterprise CRM  → Spring MVC · Meta API · MySQL",
-    "SaaS & Systems  → Rust · Next.js · Spring Boot",
-    "Mobile Apps     → React Native · Expo · Firebase",
+    "Enterprise CRM  â†’ Spring MVC Â· Meta API Â· MySQL",
+    "SaaS & Systems  â†’ Rust Â· Next.js Â· Spring Boot",
+    "Mobile Apps     â†’ React Native Â· Expo Â· Firebase",
   ],
 
-  openTo:   ["Freelance 💼", "Collabs 🤝", "Open-Source 🌐"],
-  funFact:  "I debug with console.log() and I'm not sorry 😄",
+  openTo:   ["Freelance ðŸ’¼", "Collabs ðŸ¤", "Open-Source ðŸŒ"],
+  funFact:  "I debug with console.log() and I'm not sorry ðŸ˜„",
 };
 ```
 
@@ -104,13 +104,13 @@ const pasan: FullStackEngineer = {
 
 ---
 
-<!-- ████  EXPERIENCE  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  EXPERIENCE  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%92%BC%20%20Experience%20%26%20Education&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%F0%9F%92%BC%20%20Experience%20%26%20Education&fontSize=20&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%92%BC%20%20Experience%20%26%20Education&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="Experience & Education"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%92%BC%20%20Experience%20%26%20Education&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%F0%9F%92%BC%20%20Experience%20%26%20Education&fontSize=20&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%92%BC%20%20Experience%20%26%20Education&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="Experience & Education"/>
 </picture>
 </div>
 
@@ -126,20 +126,20 @@ const pasan: FullStackEngineer = {
   </thead>
   <tbody>
     <tr>
-      <td valign="top"><b>May 2026 – Present</b></td>
+      <td valign="top"><b>May 2026 â€“ Present</b></td>
       <td valign="top">
         <b>Software Engineering Intern</b><br/>
-        <sub>Synapse Solutions Pvt. Ltd. · Sri Lanka</sub>
+        <sub>Synapse Solutions Pvt. Ltd. Â· Sri Lanka</sub>
       </td>
       <td valign="top">
         Integrating <b>Facebook Marketing Campaign</b> features into an enterprise CRM platform using <b>Java Spring MVC, JSP, AngularJS &amp; MySQL</b>. Resolved Meta Marketing API 400 errors across campaign/ad-set flows, shipped an on-demand <code>/sync-insights</code> endpoint, fixed Channels-page account identifier bugs, and debugged <b>Asterisk ARI</b> DTMF audio-switching &amp; Maven WAR packaging.
       </td>
     </tr>
     <tr>
-      <td valign="top"><b>2022 – 2026</b></td>
+      <td valign="top"><b>2022 â€“ 2026</b></td>
       <td valign="top">
         <b>BSc (Hons) Software Engineering</b><br/>
-        <sub>Java Institute — Birmingham City University, UK</sub>
+        <sub>Java Institute â€” Birmingham City University, UK</sub>
       </td>
       <td valign="top">
         Built academic &amp; production-style full-stack systems spanning <b>Java OOP design patterns</b>, relational database modeling (<b>MySQL / PostgreSQL</b>), enterprise <b>Jakarta EE / Spring</b>, mobile apps (<b>React Native / Android</b>), and modern <b>TypeScript / React</b> web applications.
@@ -154,13 +154,13 @@ const pasan: FullStackEngineer = {
 
 ---
 
-<!-- ████  TECH ARSENAL  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  TECH ARSENAL  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%E2%9A%A1%20%20Tech%20Arsenal&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%E2%9A%A1%20%20Tech%20Arsenal&fontSize=20&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%E2%9A%A1%20%20Tech%20Arsenal&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="Tech Arsenal"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%E2%9A%A1%20%20Tech%20Arsenal&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%E2%9A%A1%20%20Tech%20Arsenal&fontSize=20&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%E2%9A%A1%20%20Tech%20Arsenal&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="Tech Arsenal"/>
 </picture>
 </div>
 
@@ -206,13 +206,13 @@ const pasan: FullStackEngineer = {
 
 ---
 
-<!-- ████  FEATURED PROJECTS  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  FEATURED PROJECTS  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%9A%80%20%20Featured%20Projects&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%F0%9F%9A%80%20%20Featured%20Projects&fontSize=20&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%9A%80%20%20Featured%20Projects&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="Featured Projects"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%9A%80%20%20Featured%20Projects&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%F0%9F%9A%80%20%20Featured%20Projects&fontSize=20&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%9A%80%20%20Featured%20Projects&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="Featured Projects"/>
 </picture>
 </div>
 
@@ -223,22 +223,22 @@ const pasan: FullStackEngineer = {
   <tr>
     <td valign="top" width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%93%A5%20%20AnyDown&fontSize=19&fontColor=c084fc&fontAlignY=68"/>
-        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%93%A5%20%20AnyDown&fontSize=19&fontColor=6b21a8&fontAlignY=68"/>
-        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%93%A5%20%20AnyDown&fontSize=19&fontColor=c084fc&fontAlignY=68" width="100%"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%93%A5%20%20AnyDown&fontSize=19&fontColor=e9d5ff&fontAlignY=68"/>
+        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%93%A5%20%20AnyDown&fontSize=19&fontColor=5b21b6&fontAlignY=68"/>
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%93%A5%20%20AnyDown&fontSize=19&fontColor=e9d5ff&fontAlignY=68" width="100%"/>
       </picture>
       <br/><b>Multi-Platform Video &amp; Audio Downloader</b><br/>
       Full-stack PWA with platform-aware themes, format chooser, and MP3 extraction via <code>yt-dlp</code> + FFmpeg across 1,000+ platforms.<br/><br/>
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/yt--dlp-FF0000?style=flat-square&logo=youtube&logoColor=white"/><br/><br/>
-      ⭐ <b>5 stars</b> &nbsp;·&nbsp; <a href="https://github.com/pasanhansaka/AnyDown"><img src="https://img.shields.io/badge/View_Repo-9333ea?style=for-the-badge&logo=github&logoColor=white"/></a>
+      â­ <b>5 stars</b> &nbsp;Â·&nbsp; <a href="https://github.com/pasanhansaka/AnyDown"><img src="https://img.shields.io/badge/View_Repo-9333ea?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
     <td valign="top" width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%8E%AC%20%20MovieExplorer&fontSize=19&fontColor=c084fc&fontAlignY=68"/>
-        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%8E%AC%20%20MovieExplorer&fontSize=19&fontColor=6b21a8&fontAlignY=68"/>
-        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%8E%AC%20%20MovieExplorer&fontSize=19&fontColor=c084fc&fontAlignY=68" width="100%"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%8E%AC%20%20MovieExplorer&fontSize=19&fontColor=e9d5ff&fontAlignY=68"/>
+        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%8E%AC%20%20MovieExplorer&fontSize=19&fontColor=5b21b6&fontAlignY=68"/>
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%8E%AC%20%20MovieExplorer&fontSize=19&fontColor=e9d5ff&fontAlignY=68" width="100%"/>
       </picture>
       <br/><b>Full-Stack Movie Discovery Platform</b><br/>
       Built with React 19, TypeScript, Material UI, and Supabase. Features trending carousels, YouTube trailers, and cloud-synced watchlists.<br/><br/>
@@ -252,38 +252,38 @@ const pasan: FullStackEngineer = {
   <tr>
     <td valign="top" width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%93%9E%20%20NexaPBX&fontSize=19&fontColor=c084fc&fontAlignY=68"/>
-        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%93%9E%20%20NexaPBX&fontSize=19&fontColor=6b21a8&fontAlignY=68"/>
-        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%93%9E%20%20NexaPBX&fontSize=19&fontColor=c084fc&fontAlignY=68" width="100%"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%93%9E%20%20NexaPBX&fontSize=19&fontColor=e9d5ff&fontAlignY=68"/>
+        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%93%9E%20%20NexaPBX&fontSize=19&fontColor=5b21b6&fontAlignY=68"/>
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%93%9E%20%20NexaPBX&fontSize=19&fontColor=e9d5ff&fontAlignY=68" width="100%"/>
       </picture>
       <br/><b>Native Rust Cloud PBX &amp; Contact Center SaaS</b><br/>
       Commercial-grade multi-tenant Cloud PBX with a 100% native Rust telephony engine, WebRTC PWA softphone, Visual IVR Builder &amp; PostgreSQL RLS.<br/><br/>
       <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/><br/><br/>
-      🔒 <b>Private Repo</b> &nbsp;·&nbsp; <img src="https://img.shields.io/badge/In_Development-6b21a8?style=for-the-badge"/>
+      ðŸ”’ <b>Private Repo</b> &nbsp;Â·&nbsp; <img src="https://img.shields.io/badge/In_Development-6b21a8?style=for-the-badge"/>
     </td>
     <td valign="top" width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%92%B0%20%20FINORA&fontSize=19&fontColor=c084fc&fontAlignY=68"/>
-        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%92%B0%20%20FINORA&fontSize=19&fontColor=6b21a8&fontAlignY=68"/>
-        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%92%B0%20%20FINORA&fontSize=19&fontColor=c084fc&fontAlignY=68" width="100%"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%92%B0%20%20FINORA&fontSize=19&fontColor=e9d5ff&fontAlignY=68"/>
+        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%92%B0%20%20FINORA&fontSize=19&fontColor=5b21b6&fontAlignY=68"/>
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%92%B0%20%20FINORA&fontSize=19&fontColor=e9d5ff&fontAlignY=68" width="100%"/>
       </picture>
       <br/><b>Personal Finance &amp; Intelligence Platform</b><br/>
       Global-ready monorepo with Next.js web, Expo React Native mobile, Java 21 / Spring Boot 3.4 backend, and PostgreSQL double-entry ledger.<br/><br/>
       <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/><br/><br/>
-      🔒 <b>Private Repo</b> &nbsp;·&nbsp; <img src="https://img.shields.io/badge/In_Development-6b21a8?style=for-the-badge"/>
+      ðŸ”’ <b>Private Repo</b> &nbsp;Â·&nbsp; <img src="https://img.shields.io/badge/In_Development-6b21a8?style=for-the-badge"/>
     </td>
   </tr>
   <!-- ROW 3 -->
   <tr>
     <td valign="top" width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%94%90%20%20Universal-Contact-API&fontSize=18&fontColor=c084fc&fontAlignY=68"/>
-        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%94%90%20%20Universal-Contact-API&fontSize=18&fontColor=6b21a8&fontAlignY=68"/>
-        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%94%90%20%20Universal-Contact-API&fontSize=18&fontColor=c084fc&fontAlignY=68" width="100%"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%94%90%20%20Universal-Contact-API&fontSize=18&fontColor=e9d5ff&fontAlignY=68"/>
+        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%94%90%20%20Universal-Contact-API&fontSize=18&fontColor=5b21b6&fontAlignY=68"/>
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%94%90%20%20Universal-Contact-API&fontSize=18&fontColor=e9d5ff&fontAlignY=68" width="100%"/>
       </picture>
       <br/><b>Self-Hosted Contact Form Backend</b><br/>
       Zero-cost contact API using Node.js, Express &amp; Nodemailer with HMAC SHA-256 signatures, IP rate limiting, and honeypot spam protection.<br/><br/>
@@ -294,38 +294,38 @@ const pasan: FullStackEngineer = {
     </td>
     <td valign="top" width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%A6%8D%20%20GorillaFit&fontSize=19&fontColor=c084fc&fontAlignY=68"/>
-        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%A6%8D%20%20GorillaFit&fontSize=19&fontColor=6b21a8&fontAlignY=68"/>
-        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%A6%8D%20%20GorillaFit&fontSize=19&fontColor=c084fc&fontAlignY=68" width="100%"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%A6%8D%20%20GorillaFit&fontSize=19&fontColor=e9d5ff&fontAlignY=68"/>
+        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%A6%8D%20%20GorillaFit&fontSize=19&fontColor=5b21b6&fontAlignY=68"/>
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%A6%8D%20%20GorillaFit&fontSize=19&fontColor=e9d5ff&fontAlignY=68" width="100%"/>
       </picture>
       <br/><b>Modern Gym Landing Page</b><br/>
       Blazing-fast responsive gym site with React 19, Vite, Tailwind CSS, Framer Motion animations, and an EmailJS-powered contact form.<br/><br/>
       <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black"/>
       <img src="https://img.shields.io/badge/Tailwind-38BDF8?style=flat-square&logo=tailwindcss&logoColor=black"/>
       <img src="https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white"/><br/><br/>
-      ⭐ <b>1 star</b> &nbsp;·&nbsp; <a href="https://github.com/pasanhansaka/GorillaFit"><img src="https://img.shields.io/badge/View_Repo-9333ea?style=for-the-badge&logo=github&logoColor=white"/></a>
+      â­ <b>1 star</b> &nbsp;Â·&nbsp; <a href="https://github.com/pasanhansaka/GorillaFit"><img src="https://img.shields.io/badge/View_Repo-9333ea?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
   </tr>
   <!-- ROW 4 -->
   <tr>
     <td valign="top" width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%8F%A5%20%20GlobeMed&fontSize=19&fontColor=c084fc&fontAlignY=68"/>
-        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%8F%A5%20%20GlobeMed&fontSize=19&fontColor=6b21a8&fontAlignY=68"/>
-        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%F0%9F%8F%A5%20%20GlobeMed&fontSize=19&fontColor=c084fc&fontAlignY=68" width="100%"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%8F%A5%20%20GlobeMed&fontSize=19&fontColor=e9d5ff&fontAlignY=68"/>
+        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%F0%9F%8F%A5%20%20GlobeMed&fontSize=19&fontColor=5b21b6&fontAlignY=68"/>
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%F0%9F%8F%A5%20%20GlobeMed&fontSize=19&fontColor=e9d5ff&fontAlignY=68" width="100%"/>
       </picture>
       <br/><b>Enterprise Hospital Management System</b><br/>
       Built on Java OOP design patterns (Factory, Singleton, Observer) to manage patients, doctors, appointments, and billing at scale.<br/><br/>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
       <img src="https://img.shields.io/badge/OOP_Patterns-7c3aed?style=flat-square"/><br/><br/>
-      ⭐ <b>1 star</b> &nbsp;·&nbsp; <a href="https://github.com/pasanhansaka/GlobeMed-Hospital-Management-System"><img src="https://img.shields.io/badge/View_Repo-9333ea?style=for-the-badge&logo=github&logoColor=white"/></a>
+      â­ <b>1 star</b> &nbsp;Â·&nbsp; <a href="https://github.com/pasanhansaka/GlobeMed-Hospital-Management-System"><img src="https://img.shields.io/badge/View_Repo-9333ea?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
     <td valign="top" width="50%">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%E2%9A%A1%20%20Portfolio&fontSize=19&fontColor=c084fc&fontAlignY=68"/>
-        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%E2%9A%A1%20%20Portfolio&fontSize=19&fontColor=6b21a8&fontAlignY=68"/>
-        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:1a0040,100:0d0025&text=%E2%9A%A1%20%20Portfolio&fontSize=19&fontColor=c084fc&fontAlignY=68" width="100%"/>
+        <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%E2%9A%A1%20%20Portfolio&fontSize=19&fontColor=e9d5ff&fontAlignY=68"/>
+        <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:f3e8ff,100:e9d5ff&text=%E2%9A%A1%20%20Portfolio&fontSize=19&fontColor=5b21b6&fontAlignY=68"/>
+        <img src="https://capsule-render.vercel.app/api?type=rect&height=48&color=0:3b0764,100:1e1b4b&text=%E2%9A%A1%20%20Portfolio&fontSize=19&fontColor=e9d5ff&fontAlignY=68" width="100%"/>
       </picture>
       <br/><b>Interactive Developer Portfolio</b><br/>
       Cinematic, terminal-inspired portfolio featuring a custom boot sequence, interactive CLI shell, particle physics, and experience timeline.<br/><br/>
@@ -343,13 +343,13 @@ const pasan: FullStackEngineer = {
 
 ---
 
-<!-- ████  PROJECT TIMELINE  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  PROJECT TIMELINE  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%97%93%EF%B8%8F%20%20Project%20Timeline%20(2024%20%E2%86%92%202026)&fontSize=19&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%F0%9F%97%93%EF%B8%8F%20%20Project%20Timeline%20(2024%20%E2%86%92%202026)&fontSize=19&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%97%93%EF%B8%8F%20%20Project%20Timeline%20(2024%20%E2%86%92%202026)&fontSize=19&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="Project Timeline"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%97%93%EF%B8%8F%20%20Project%20Timeline%20(2024%20%E2%86%92%202026)&fontSize=19&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%F0%9F%97%93%EF%B8%8F%20%20Project%20Timeline%20(2024%20%E2%86%92%202026)&fontSize=19&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%97%93%EF%B8%8F%20%20Project%20Timeline%20(2024%20%E2%86%92%202026)&fontSize=19&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="Project Timeline"/>
 </picture>
 </div>
 
@@ -367,19 +367,19 @@ const pasan: FullStackEngineer = {
   <tbody>
     <tr>
       <td><b>Dec 2026</b></td>
-      <td>🔒 <b>NexaPBX</b> <sub>(Private)</sub></td>
+      <td>ðŸ”’ <b>NexaPBX</b> <sub>(Private)</sub></td>
       <td>Rust, Next.js, WebRTC, PostgreSQL, Redis</td>
       <td>Asterisk-free native Rust Cloud PBX &amp; Contact Center SaaS with Visual IVR Builder</td>
     </tr>
     <tr>
       <td><b>Dec 2026</b></td>
-      <td>🔒 <b>Orytingo Drive</b> <sub>(Private)</sub></td>
+      <td>ðŸ”’ <b>Orytingo Drive</b> <sub>(Private)</sub></td>
       <td>Multi-Tenant SaaS, PayHere</td>
       <td>Sri Lanka-first multi-tenant driving school SaaS (NIC, LKR, EN/SI/TA)</td>
     </tr>
     <tr>
       <td><b>Dec 2026</b></td>
-      <td>🔒 <b>FINORA</b> <sub>(Private)</sub></td>
+      <td>ðŸ”’ <b>FINORA</b> <sub>(Private)</sub></td>
       <td>Spring Boot 3.4, Next.js, Expo, PostgreSQL</td>
       <td>Personal finance &amp; intelligence monorepo with double-entry accounting ledger</td>
     </tr>
@@ -411,19 +411,19 @@ const pasan: FullStackEngineer = {
       <td><b>Apr 2026</b></td>
       <td><a href="https://github.com/pasanhansaka/FolderGuard"><b>FolderGuard</b></a></td>
       <td>Windows, HTML/CSS</td>
-      <td>Multi-layered Windows folder security solution ⭐ 1</td>
+      <td>Multi-layered Windows folder security solution â­ 1</td>
     </tr>
     <tr>
       <td><b>Mar 2026</b></td>
       <td><a href="https://github.com/pasanhansaka/AnyDown"><b>AnyDown</b></a></td>
       <td>React, Node.js, yt-dlp, FFmpeg</td>
-      <td>Flagship multi-platform video/audio downloader PWA ⭐ 5</td>
+      <td>Flagship multi-platform video/audio downloader PWA â­ 5</td>
     </tr>
     <tr>
       <td><b>Mar 2026</b></td>
       <td><a href="https://github.com/pasanhansaka/GorillaFit"><b>GorillaFit</b></a></td>
       <td>React 19, Vite, Tailwind, Framer</td>
-      <td>Modern animated gym landing page ⭐ 1</td>
+      <td>Modern animated gym landing page â­ 1</td>
     </tr>
     <tr>
       <td><b>Jan 2026</b></td>
@@ -441,7 +441,7 @@ const pasan: FullStackEngineer = {
       <td><b>Sep 2025</b></td>
       <td><a href="https://github.com/pasanhansaka/GlobeMed-Hospital-Management-System"><b>GlobeMed</b></a></td>
       <td>Java, MySQL, OOP Patterns</td>
-      <td>Enterprise hospital management system ⭐ 1</td>
+      <td>Enterprise hospital management system â­ 1</td>
     </tr>
     <tr>
       <td><b>Jul 2025</b></td>
@@ -484,13 +484,13 @@ const pasan: FullStackEngineer = {
 
 <br/>
 
-<!-- ████  STATS  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  STATS  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%93%8A%20%20Github%20Stats&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%F0%9F%93%8A%20%20Github%20Stats&fontSize=20&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%93%8A%20%20Github%20Stats&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="GitHub Stats"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%93%8A%20%20Github%20Stats&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%F0%9F%93%8A%20%20Github%20Stats&fontSize=20&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%93%8A%20%20Github%20Stats&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="GitHub Stats"/>
 </picture>
 </div>
 
@@ -533,13 +533,13 @@ const pasan: FullStackEngineer = {
 
 <br/>
 
-<!-- ████  TROPHIES  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  TROPHIES  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%8F%86%20%20Github%20Trophies&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%F0%9F%8F%86%20%20Github%20Trophies&fontSize=20&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%8F%86%20%20Github%20Trophies&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="GitHub Trophies"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%8F%86%20%20Github%20Trophies&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%F0%9F%8F%86%20%20Github%20Trophies&fontSize=20&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%8F%86%20%20Github%20Trophies&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="GitHub Trophies"/>
 </picture>
 </div>
 
@@ -561,13 +561,13 @@ const pasan: FullStackEngineer = {
 
 <br/>
 
-<!-- ████  CONTRIBUTION GRAPH  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  CONTRIBUTION GRAPH  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%93%88%20%20Github%20Contributions%20Chart&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%F0%9F%93%88%20%20Github%20Contributions%20Chart&fontSize=20&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%93%88%20%20Github%20Contributions%20Chart&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="GitHub Contributions Chart"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%93%88%20%20Github%20Contributions%20Chart&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%F0%9F%93%88%20%20Github%20Contributions%20Chart&fontSize=20&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%93%88%20%20Github%20Contributions%20Chart&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="GitHub Contributions Chart"/>
 </picture>
 </div>
 
@@ -589,13 +589,13 @@ const pasan: FullStackEngineer = {
 
 <br/>
 
-<!-- ████  SNAKE  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  SNAKE  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%90%8D%20%20Eating%20My%20Git%20Commits&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%F0%9F%90%8D%20%20Eating%20My%20Git%20Commits&fontSize=20&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%F0%9F%90%8D%20%20Eating%20My%20Git%20Commits&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="Eating My Git Commits"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%90%8D%20%20Eating%20My%20Git%20Commits&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%F0%9F%90%8D%20%20Eating%20My%20Git%20Commits&fontSize=20&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%F0%9F%90%8D%20%20Eating%20My%20Git%20Commits&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="Eating My Git Commits"/>
 </picture>
 </div>
 
@@ -617,13 +617,13 @@ const pasan: FullStackEngineer = {
 
 <br/>
 
-<!-- ████  SUPPORT  ████ -->
+<!-- â–ˆâ–ˆâ–ˆâ–ˆ  SUPPORT  â–ˆâ–ˆâ–ˆâ–ˆ -->
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%E2%98%95%20%20Support%20Me&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:f3e8ff,50:e9d5ff,100:f3e8ff&text=%E2%98%95%20%20Support%20Me&fontSize=20&fontColor=3b0764&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2"/>
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:0d0020,50:1a0045,100:0d0020&text=%E2%98%95%20%20Support%20Me&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn&stroke=9333ea&strokeWidth=2" width="55%" alt="Support Me"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%E2%98%95%20%20Support%20Me&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:ede9fe,50:ddd6fe,100:ede9fe&text=%E2%98%95%20%20Support%20Me&fontSize=20&fontColor=6d28d9&fontAlignY=50&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=56&color=0:2e1065,50:581c87,100:2e1065&text=%E2%98%95%20%20Support%20Me&fontSize=20&fontColor=ffffff&fontAlignY=50&animation=fadeIn" width="55%" alt="Support Me"/>
 </picture>
 </div>
 
@@ -631,12 +631,12 @@ const pasan: FullStackEngineer = {
 
 <div align="center">
 
-*If my work saved you hours — a coffee keeps the commits flowing ✨*
+*If my work saved you hours â€” a coffee keeps the commits flowing âœ¨*
 
 <br/>
 
-<a href="https://www.buymeacoffee.com/pasanhansaka"><img src="https://img.shields.io/badge/☕_Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/></a>&nbsp;&nbsp;
-<a href="https://github.com/sponsors/pasanhansaka"><img src="https://img.shields.io/badge/💜_Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"/></a>
+<a href="https://www.buymeacoffee.com/pasanhansaka"><img src="https://img.shields.io/badge/â˜•_Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/></a>&nbsp;&nbsp;
+<a href="https://github.com/sponsors/pasanhansaka"><img src="https://img.shields.io/badge/ðŸ’œ_Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"/></a>
 
 </div>
 
@@ -646,7 +646,7 @@ const pasan: FullStackEngineer = {
 
 ---
 
-<!-- ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓  FOOTER SVG  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ -->
+<!-- â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“  FOOTER SVG  â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“â–“ -->
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/pasanhansaka/pasanhansaka/main/footer.svg" width="100%" alt="Let's build something extraordinary"/>
